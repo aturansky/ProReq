@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Requirements</title>
+<meta name="claude:search" content="A requirements workspace where one shared set of requirements is created and edited as an editable table, a drag-and-drop diagram with trace links, or a numbered specification document. Edits in any view show up in the others, with hierarchy, status, priority and traceability links. Similar to a lightweight requirements management or traceability tool.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><h1>Requirements</h1><span id="count" class="muted"></span></div>
+  <nav class="tabs" role="tablist" aria-label="Views">
+    <a href="#table" data-v="table" role="tab">Table</a><a href="#diagram" data-v="diagram" role="tab">Diagram</a><a href="#document" data-v="document" role="tab">Document</a>
+  </nav>
+  <div class="acts">
+    <button id="add" class="pri">+ Requirement</button>
+    <button id="undo" disabled>Undo</button>
+    <button id="data">Data</button>
+    <span id="save" class="pill">Connecting…</span>
+  </div>
+</header>
+<div id="note" class="note" hidden></div>
+<div class="wrap" id="wrap">
+  <main id="main"></main>
+  <aside id="panel" hidden aria-label="Details"></aside>
+</div>
+<div id="toast" class="toast" hidden role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
